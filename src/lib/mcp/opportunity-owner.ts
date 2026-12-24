@@ -1,6 +1,6 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
 
-const DEFAULT_OPPORTUNITY_OWNER_EMAIL = 'vieww.weeraphat@gmail.com';
+const DEFAULT_OPPORTUNITY_OWNER_EMAIL = 'cargo@omgexp.com';
 
 export async function resolveOpportunityOwnerId(
   supabase: SupabaseClient,
